@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Playground.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7821de48d5ac9ec311063b8ef6d376a5a45f0c59")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ec95a7eb01dc91d8aac9c226b9727b5a17a3cc0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Playground.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Playground.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
