@@ -14,7 +14,7 @@ namespace Playground.API.Controllers
       private readonly IMongoCollection<User> _users;
       public ProductsController()
         {
-            var connectionString = "mongodb+srv://hyperdaze6_db_user:Br1g1dM3tuh@playgrounddemo.iolbl05.mongodb.net/?appName=PlaygroundDemo";
+            var connectionString = Environment.GetEnvironmentVariable("MONGO_URI");
             var client = new MongoClient(connectionString);
             var database = client.GetDatabase("testdb");
             _users = database.GetCollection<User>("users");

@@ -44,3 +44,4 @@
 /Users/bree/Library/Mobile Documents/com~apple~CloudDocs/BAZE/Playground.API/bin/Debug/net8.0/SharpCompress.dll
 /Users/bree/Library/Mobile Documents/com~apple~CloudDocs/BAZE/Playground.API/bin/Debug/net8.0/Snappier.dll
 /Users/bree/Library/Mobile Documents/com~apple~CloudDocs/BAZE/Playground.API/bin/Debug/net8.0/ZstdSharp.dll
+/Users/bree/Library/Mobile Documents/com~apple~CloudDocs/BAZE/Playground.API/obj/Debug/net8.0/Playground.API.sourcelink.json
